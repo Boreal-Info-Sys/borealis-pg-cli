@@ -12,7 +12,7 @@
     "@oclif/core": "^4.14.0",
     "csv-stringify": "^6.9.0",
     "dotenv": "^18.0.10",
-    "inquirer": "^14.3.2",
+    "inquirer": "^16.0.0",
     "js-yaml": "^5.6.0",
     "luxon": "^3.7.2",
     "pg": "^8.23.1",
@@ -40,13 +40,13 @@
     "nock": "14.0.17",
     "nyc": "18.0.0",
     "oclif": "4.24.0",
-    "prettier": "3.10.2",
+    "prettier": "3.10.3",
     "shx": "0.4.0",
     "tinyglobby": "0.2.17",
     "ts-mockito": "2.6.1",
     "ts-node": "10.9.2",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.75.0"
+    "typescript-eslint": "8.76.0"
   },
   "allowScripts": {
     "cpu-features": false,
